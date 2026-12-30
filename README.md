@@ -132,15 +132,22 @@ The results are estimates. They rest on these assumptions:
 
 Educational project. The app gives estimates from the numbers you enter. It is not financial advice and does not replace a bank or a financial adviser. Offer terms, fees and tax rules differ by lender and can change.
 
-## Team
+## Author
 
-| Name | Role |
-|---|---|
-| [Kovid Sharma] | [Developer] |
-| [Name] | [Researcher] |
-| [Name] | [Tester] |
-| [Name] | [Report writer] |
-| [Name] | [Presenter] |
+**Kovid Sharma** — Sole Developer
 
-Project guide: [Faculty name]  
-Department of CSE, KCC Institute of Technology and Management, Greater Noida.
+**Project Type:** B.Tech Academic Mini-Project  
+**Institution:** KCC Institute of Technology and Management  
+**Course Code:** CC 492  
+**Year:** 2026
+
+This project was independently developed as part of my B.Tech academic coursework.
+
+I independently handled the project concept, calculations, application development, interface design, testing, documentation, and presentation.
+
+The interface layout, visual style, and colour palette reflect my own design decisions during the development process. The project was created as an academic learning exercise to explore EMI calculations and help users understand the actual costs behind different loan and payment offers.
+
+**Project Guide:** [Ms. Smrita Chaubey]
+
+**Department:** Computer Science and Engineering  
+KCC Institute of Technology and Management, Greater Noida.
